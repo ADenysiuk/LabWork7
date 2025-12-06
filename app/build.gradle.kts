@@ -39,6 +39,7 @@ dependencies {
     implementation("com.squareup.retrofit:retrofit:2.0.0-beta2")
     implementation("com.google.code.gson:gson:2.13.2")
     implementation("com.squareup.retrofit:converter-gson:2.0.0-beta2")
+    implementation("com.google.android.gms:play-services-maps:17.0.0")
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
